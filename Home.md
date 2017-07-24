@@ -1,2 +1,3 @@
 Welcome to the tgmod wiki!
-A bunch of shitty ideas, shittily thrown together. 
+Wiki information should be relevant to v0.3.7.2. 
+The actual code in repository has been updated past that. 
