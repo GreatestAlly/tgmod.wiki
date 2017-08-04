@@ -1,16 +1,20 @@
 # Dwarfs
 ## In Space
-Debuffs: Suffocation, Slow
+Debuffs: Suffocation, Slow, Bleeding, Poisoned
 
 ## On Surface
-Debuffs: Weak, Confused, Slow, Bleeding
+Debuffs: Weak, Confused, Slow, Bleeding, Poisoned
 
 # Elves
-## Underground (excludes Jungle)
-Debuffs: Darkness, Weak
+## Elven Blessing
+Buff that appears when elf characters are near grass/moss, excluding corrupt/crimson grass. 
+Prevents the debuffs listed below from occuring. 
 
-## Caverns (excludes Jungle)
-Debuffs: Blackout, Bleeding, Weak
+## Underground
+Debuffs: Darkness, Weak, Poisoned
+
+## Caverns
+Debuffs: Blackout, Bleeding, Weak, Poisoned
 
 ## Hell 
 Debuffs: Horrified, Bleeding, Burning
